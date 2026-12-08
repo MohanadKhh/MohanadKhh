@@ -3,7 +3,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:512BD4,50:7C5CFF,100:22D3EE&text=Mohanad%20Khaled&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=.NET%20Full%20Stack%20%7C%20Dynamics%20365%20%26%20Power%20Platform&descSize=20&descAlignY=60&animation=fadeIn" alt="Mohanad Khaled header" />
+<img width="100%" src="./assets/header.svg" alt="Mohanad Khaled header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7C5CFF&center=true&vCenter=true&width=700&lines=MS+Dynamics+CRM+%26+.NET+Developer+%40+TechLabs+London;Clean+Architecture+%7C+ASP.NET+Core+%7C+Angular;Microsoft+Certified+%E2%80%94+PL-400+Power+Platform+Developer;Building+business+software+that+scales" alt="Typing animation" />
@@ -77,15 +77,29 @@ I enjoy turning business requirements into clean, maintainable systems, from the
 <!-- ============ FEATURED PROJECTS ============ -->
 ## 🚀 Featured Projects
 
-<!-- Replace `repo=` values with your exact repository names -->
-<div align="center">
-  <a href="https://github.com/mohanadkhh/CliniKa">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanadkhh&repo=CliniKa&theme=transparent&title_color=7C5CFF&text_color=C9D1D9&icon_color=22D3EE&border_color=30363D&bg_color=0D1117" alt="CliniKa" />
-  </a>
-  <a href="https://github.com/mohanadkhh/Dimenza">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanadkhh&repo=Dimenza&theme=transparent&title_color=7C5CFF&text_color=C9D1D9&icon_color=22D3EE&border_color=30363D&bg_color=0D1117" alt="Dimenza" />
-  </a>
-</div>
+<!-- Update the repo links to your exact repository names -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mohanadkhh/CliniKa">🏥 CliniKa</a></h3>
+      <p>Graduation project: a clinic management system built with .NET 10 and Clean Architecture.</p>
+      <p>
+        <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+        <img src="https://img.shields.io/badge/Clean_Architecture-7C5CFF?style=flat-square" alt="Clean Architecture" />
+        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mohanadkhh/Dimenza">🛍️ Dimenza</a></h3>
+      <p>E-commerce demo for a boutique brand, with an ASP.NET Web API backend.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -109,9 +123,9 @@ timeline
 <!-- ============ GITHUB STATS ============ -->
 ## 📊 GitHub Analytics
 
+<!-- Generated daily by .github/workflows/metrics.yml -->
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mohanadkhh&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7C5CFF&text_color=C9D1D9&icon_color=22D3EE&border_color=30363D&ring_color=7C5CFF" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanadkhh&layout=compact&langs_count=8&bg_color=0D1117&title_color=7C5CFF&text_color=C9D1D9&border_color=30363D" alt="Top languages" />
+  <img src="./assets/metrics.svg" alt="GitHub metrics and top languages" />
 </div>
 
 <div align="center">
@@ -119,11 +133,7 @@ timeline
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohanadkhh&bg_color=0D1117&color=C9D1D9&line=7C5CFF&point=22D3EE&area=true&area_color=7C5CFF&hide_border=true" alt="Contribution activity graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohanadkhh&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies" />
+  <img src="./assets/isocalendar.svg" alt="3D contribution calendar" />
 </div>
 
 <br/>
@@ -145,4 +155,4 @@ timeline
 I'm open to **.NET**, **Angular** and **Dynamics 365 / Power Platform** conversations and collaborations.
 The fastest way to reach me is [LinkedIn](https://linkedin.com/in/mohanad-khaled).
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22D3EE,50:7C5CFF,100:512BD4&section=footer" alt="Footer" />
+<img width="100%" src="./assets/footer.svg" alt="Footer" />

@@ -81,7 +81,7 @@ I enjoy turning business requirements into clean, maintainable systems, from the
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mohanadkhh/CliniKa">🏥 CliniKa</a></h3>
-      <p>Graduation project: a clinic management system built with .NET 10 and Clean Architecture.</p>
+      <p>Clinic AI Assistance built with .NET 10, Clean Architecture, Angular, Multi AI Agents, and RAG. </p>
       <p>
         <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
         <img src="https://img.shields.io/badge/Clean_Architecture-7C5CFF?style=flat-square" alt="Clean Architecture" />
@@ -90,7 +90,7 @@ I enjoy turning business requirements into clean, maintainable systems, from the
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mohanadkhh/Dimenza">🛍️ Dimenza</a></h3>
-      <p>E-commerce demo for a boutique brand, with an ASP.NET Web API backend.</p>
+      <p>E-commerce for a 3D Printing brand, with an ASP.NET Web API backend and Angular for Frontend. </p>
       <p>
         <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />

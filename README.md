@@ -109,13 +109,14 @@ I enjoy turning business requirements into clean, maintainable systems, from the
 ```mermaid
 timeline
     title From student to professional developer
-    2024 : Started ITI 9-month Full Stack Diploma
-         : .NET, BI and CRM / Power Platform
+    2024 : Learn more in Backend, Design Architechure
+         : Work as software instructor at @iSchool
     2025 : Graduated from Ain Shams University
-         : Completed ITI diploma
-         : Earned Microsoft PL-400
-    2026 : Joined TechLabs London & iProperty Cloud
-         : CRM and .NET Developer
+         : Started ITI 9-month Full Stack CRM Diploma
+         : Completed ITI diploma  
+    2026 : Earned Microsoft PL-400 Certificate
+         : Completed ITI 9-Month diploma
+         : Joined @TechLabs London Company as Dynamics CRM and .NET developer
 ```
 
 <br/>

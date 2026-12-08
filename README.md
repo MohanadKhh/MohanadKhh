@@ -112,7 +112,7 @@ timeline
     2024 : Learn more in Backend, Design Architechure
          : Work as software instructor at @iSchool
     2025 : Graduated from Computer Engineering - Ain Shams University
-         : Started ITI 9-month Full Stack CRM Diploma
+         : Started ITI 9-month Full Stack & CRM Diploma
     2026 : Earned Microsoft PL-400 Certificate
          : Completed ITI 9-Month diploma
          : Joined @TechLabs London Company as Dynamics CRM and .NET developer
